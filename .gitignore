@@ -1,0 +1,9 @@
+scraper
+web/frontend/node_modules
+web/frontend/.env
+web/frontend/.next
+web/frontend/dist
+web/frontend/build
+
+
+*.pth
